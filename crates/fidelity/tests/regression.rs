@@ -1,4 +1,6 @@
 //! The whole collection, with RustyText under test: no note may fall by more than one point.
+//! The notes of right-to-left `.odt` files after saving depend on the fonts installed (up to 27 points): the reference
+//! keeps the lowest seen.
 //! To accept new notes: `cargo run -p rt-fidelity -- --update-baseline` (and the same with `--roundtrip`).
 
 use rt_fidelity::baseline::Baseline;
