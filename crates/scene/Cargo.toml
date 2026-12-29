@@ -1,0 +1,15 @@
+[package]
+name = "rt-scene"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+serde.workspace = true
+rt-core.workspace = true
+rt-document.workspace = true
+
+[lints]
+workspace = true

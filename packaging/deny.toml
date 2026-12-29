@@ -1,0 +1,43 @@
+# Run from the root: cargo deny --all-features check --config packaging/deny.toml
+[graph]
+targets = [
+  "x86_64-unknown-linux-gnu",
+  "aarch64-unknown-linux-gnu",
+  "x86_64-pc-windows-msvc",
+  "x86_64-apple-darwin",
+  "aarch64-apple-darwin",
+  "wasm32-unknown-unknown",
+]
+
+[licenses]
+# Keep in step with about.toml.
+allow = [
+  "MIT",
+  "Apache-2.0",
+  "BSD-2-Clause",
+  "BSD-3-Clause",
+  "Zlib",
+  "MPL-2.0",
+  "Unicode-3.0",
+  "ISC",
+]
+private = { ignore = true }
+# Permissive but outside the list; both come with the Windows clipboard of eframe.
+exceptions = [
+  { crate = "clipboard-win", allow = ["BSL-1.0"] },
+  { crate = "error-code", allow = ["BSL-1.0"] },
+]
+
+[advisories]
+yanked = "deny"
+# Unmaintained, not vulnerable; listed by number so that a new one is still seen.
+ignore = [
+  { id = "RUSTSEC-2026-0206", reason = "rustybuzz: unmaintained, used by usvg; no known vulnerability" },
+]
+
+[bans]
+multiple-versions = "allow"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"

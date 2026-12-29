@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name={{name}}
+GenericName=Word Processor
+GenericName[fr]=Traitement de texte
+Comment=Write and edit text documents
+Comment[fr]=Rédiger et modifier des documents texte
+Exec={{exec}} {{exec_arg}}
+Icon={{icon}}
+Terminal=false
+Categories=Office;WordProcessor;
+Keywords=text;document;odt;docx;rtf;texte;
+StartupWMClass={{exec}}
+{{#if mime_type}}
+MimeType={{mime_type}};
+{{/if}}

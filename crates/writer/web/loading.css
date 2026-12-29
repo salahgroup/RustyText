@@ -1,0 +1,17 @@
+:root { --page: #ebecf0; --text: #1d2026; --muted: #5d626d; --track: #d4d7de; --accent: #b4521f; }
+@media (prefers-color-scheme: dark) {
+  :root { --page: #151619; --text: #eceef2; --muted: #a2a7b2; --track: #30333b; --accent: #e8894a; }
+}
+html, body { margin: 0; height: 100%; overflow: hidden; background: var(--page); color: var(--text); font-family: system-ui, sans-serif; }
+canvas { width: 100%; height: 100%; display: block; outline: none; }
+#loading { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 24px; text-align: center; background: var(--page); }
+#loading img { filter: drop-shadow(0 8px 18px rgb(0 0 0 / .18)); }
+h1 { margin: 6px 0 0; font-size: 1.35rem; font-weight: 600; }
+p { margin: 0; color: var(--muted); font-size: .92rem; }
+progress { width: min(280px, 70vw); height: 6px; border: 0; border-radius: 3px; overflow: hidden; background: var(--track); appearance: none; }
+progress::-webkit-progress-bar { background: var(--track); }
+progress::-webkit-progress-value { background: var(--accent); transition: width .15s; }
+progress::-moz-progress-bar { background: var(--accent); }
+.note { font-size: .8rem; }
+.failed progress { display: none; }
+@media (prefers-reduced-motion: reduce) { progress::-webkit-progress-value { transition: none; } }

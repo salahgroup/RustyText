@@ -1,0 +1,25 @@
+//! The faces compiled into the program: (family, bold, italic, file).
+
+pub(crate) const FACES: &[(&str, bool, bool, &[u8])] = &[
+    ("Carlito", false, false, include_bytes!("../../../assets/fonts/Carlito-Regular.ttf")),
+    ("Carlito", true, false, include_bytes!("../../../assets/fonts/Carlito-Bold.ttf")),
+    ("Carlito", false, true, include_bytes!("../../../assets/fonts/Carlito-Italic.ttf")),
+    ("Carlito", true, true, include_bytes!("../../../assets/fonts/Carlito-BoldItalic.ttf")),
+    ("Caladea", false, false, include_bytes!("../../../assets/fonts/Caladea-Regular.ttf")),
+    ("Caladea", true, false, include_bytes!("../../../assets/fonts/Caladea-Bold.ttf")),
+    ("Caladea", false, true, include_bytes!("../../../assets/fonts/Caladea-Italic.ttf")),
+    ("Caladea", true, true, include_bytes!("../../../assets/fonts/Caladea-BoldItalic.ttf")),
+    ("Liberation Serif", false, false, include_bytes!("../../../assets/fonts/LiberationSerif-Regular.ttf")),
+    ("Liberation Serif", true, false, include_bytes!("../../../assets/fonts/LiberationSerif-Bold.ttf")),
+    ("Liberation Serif", false, true, include_bytes!("../../../assets/fonts/LiberationSerif-Italic.ttf")),
+    ("Liberation Serif", true, true, include_bytes!("../../../assets/fonts/LiberationSerif-BoldItalic.ttf")),
+    ("Liberation Sans", false, false, include_bytes!("../../../assets/fonts/LiberationSans-Regular.ttf")),
+    ("Liberation Sans", true, false, include_bytes!("../../../assets/fonts/LiberationSans-Bold.ttf")),
+    ("Liberation Sans", false, true, include_bytes!("../../../assets/fonts/LiberationSans-Italic.ttf")),
+    ("Liberation Sans", true, true, include_bytes!("../../../assets/fonts/LiberationSans-BoldItalic.ttf")),
+    ("Liberation Mono", false, false, include_bytes!("../../../assets/fonts/LiberationMono-Regular.ttf")),
+    ("Liberation Mono", true, false, include_bytes!("../../../assets/fonts/LiberationMono-Bold.ttf")),
+    ("Liberation Mono", false, true, include_bytes!("../../../assets/fonts/LiberationMono-Italic.ttf")),
+    ("Liberation Mono", true, true, include_bytes!("../../../assets/fonts/LiberationMono-BoldItalic.ttf")),
+    ("DejaVu Sans", false, false, include_bytes!("../../../assets/fonts/DejaVuSans.ttf")),
+];

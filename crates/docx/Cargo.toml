@@ -1,0 +1,24 @@
+[package]
+name = "rt-docx"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+aes = "0.9.4"
+base64 = "0.23.1"
+cfb = "0.17.0"
+quick-xml = { version = "0.43", default-features = false }
+rt-core.workspace = true
+rt-document.workspace = true
+sha1 = "0.11.0"
+sha2 = "0.11.3"
+zip = { version = "9", default-features = false, features = ["deflate"] }
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+zip = { version = "9", default-features = false, features = ["deflate"] }

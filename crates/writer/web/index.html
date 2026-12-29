@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RustyText</title>
+  <meta name="description" content="Traitement de texte qui fonctionne dans le navigateur, sans envoyer vos documents.">
+  <meta name="theme-color" content="#9c3b18">
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="apple-touch-icon" href="icon-256.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="loading.css">
+</head>
+<body>
+  <canvas id="CANVAS_ID"></canvas>
+  <main id="loading" data-size="WASM_BYTES">
+    <img src="icon.svg" alt="" width="96" height="96">
+    <h1>RustyText</h1>
+    <progress id="progress" max="1" value="0" aria-label="Chargement"></progress>
+    <p id="status" role="status">Chargement…</p>
+    <p class="note">Vos documents restent sur votre appareil.</p>
+  </main>
+  <noscript>RustyText a besoin de JavaScript.</noscript>
+  <script type="module" src="loading.js"></script>
+</body>
+</html>

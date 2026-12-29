@@ -1,0 +1,18 @@
+[package]
+name = "rt-fonts"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+rt-core.workspace = true
+rt-scene.workspace = true
+skrifa = "0.50"
+
+[lints]
+workspace = true
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+fontdb = "0.24"

@@ -1,0 +1,21 @@
+[package]
+name = "rt-textformats"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+base64 = { version = "0.23", default-features = false, features = ["std"] }
+cssparser = { version = "0.38", default-features = false }
+encoding_rs = "0.8"
+imagesize = { version = "0.15", default-features = false, features = ["png", "jpeg", "gif", "bmp", "webp", "tiff"] }
+oem_cp = "2"
+pulldown-cmark = { version = "0.13", default-features = false }
+rt-core.workspace = true
+rt-document.workspace = true
+scraper = { version = "0.29", default-features = false }
+
+[lints]
+workspace = true

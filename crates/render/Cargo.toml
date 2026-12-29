@@ -1,0 +1,27 @@
+[package]
+name = "rt-render"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+rt-core.workspace = true
+rt-document.workspace = true
+rt-scene.workspace = true
+tiny-skia = { version = "0.12", default-features = false, features = ["std", "simd"] }
+skrifa = "0.42"
+zeno = "0.3"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif", "webp", "bmp", "tiff"] }
+resvg = { version = "0.47", default-features = false, features = ["text", "raster-images"] }
+flate2 = "1"
+metafile = "1"
+
+[dev-dependencies]
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif", "webp", "bmp", "tiff"] }
+rustybuzz = "0.20"
+write-fonts = { version = "0.48", features = ["read"] }
+
+[lints]
+workspace = true

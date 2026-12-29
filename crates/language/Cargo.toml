@@ -1,0 +1,23 @@
+[package]
+name = "rt-language"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+rt-core.workspace = true
+rt-document.workspace = true
+spellbook = "0.4.2"
+rapidfuzz = "0.5"
+unicode-normalization = "0.1.26"
+unicode-segmentation = "1.14"
+miniz_oxide = "0.9.1"
+aho-corasick = "1.1.5"
+
+[build-dependencies]
+miniz_oxide = "0.9.1"
+
+[lints]
+workspace = true

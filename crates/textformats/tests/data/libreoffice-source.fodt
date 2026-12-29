@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<office:document xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0" xmlns:style="urn:oasis:names:tc:opendocument:xmlns:style:1.0" xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0" xmlns:table="urn:oasis:names:tc:opendocument:xmlns:table:1.0" xmlns:draw="urn:oasis:names:tc:opendocument:xmlns:drawing:1.0" xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" xmlns:svg="urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" office:version="1.3" office:mimetype="application/vnd.oasis.opendocument.text">
+<office:styles>
+<style:style style:name="Standard" style:family="paragraph"><style:text-properties style:font-name="Liberation Serif" fo:font-size="12pt"/></style:style>
+<style:style style:name="Heading_20_1" style:display-name="Heading 1" style:family="paragraph" style:parent-style-name="Standard" style:default-outline-level="1"><style:paragraph-properties fo:margin-top="0.4cm" fo:margin-bottom="0.2cm"/><style:text-properties fo:font-size="18pt" fo:font-weight="bold" fo:color="#1f4e79"/></style:style>
+<text:list-style style:name="L1"><text:list-level-style-bullet text:level="1" text:bullet-char="•"><style:list-level-properties text:list-level-position-and-space-mode="label-alignment"><style:list-level-label-alignment text:label-followed-by="listtab" fo:text-indent="-0.6cm" fo:margin-left="1.2cm"/></style:list-level-properties></text:list-level-style-bullet><text:list-level-style-number text:level="2" style:num-format="a" style:num-suffix=")"><style:list-level-properties text:list-level-position-and-space-mode="label-alignment"><style:list-level-label-alignment text:label-followed-by="listtab" fo:text-indent="-0.6cm" fo:margin-left="1.8cm"/></style:list-level-properties></text:list-level-style-number></text:list-style>
+<text:list-style style:name="L2"><text:list-level-style-number text:level="1" style:num-format="1" style:num-suffix="."><style:list-level-properties text:list-level-position-and-space-mode="label-alignment"><style:list-level-label-alignment text:label-followed-by="listtab" fo:text-indent="-0.6cm" fo:margin-left="1.2cm"/></style:list-level-properties></text:list-level-style-number></text:list-style>
+</office:styles>
+<office:automatic-styles>
+<style:style style:name="B" style:family="text"><style:text-properties fo:font-weight="bold"/></style:style>
+<style:style style:name="I" style:family="text"><style:text-properties fo:font-style="italic"/></style:style>
+<style:style style:name="U" style:family="text"><style:text-properties style:text-underline-style="solid"/></style:style>
+<style:style style:name="R" style:family="text"><style:text-properties fo:color="#c00000" fo:font-size="16pt"/></style:style>
+<style:style style:name="H" style:family="text"><style:text-properties fo:background-color="#ffff00"/></style:style>
+<style:style style:name="S" style:family="text"><style:text-properties style:text-position="super 58%"/></style:style>
+<style:style style:name="J" style:family="paragraph" style:parent-style-name="Standard"><style:paragraph-properties fo:text-align="justify" fo:margin-bottom="0.3cm" fo:line-height="130%"/></style:style>
+<style:style style:name="C" style:family="paragraph" style:parent-style-name="Standard"><style:paragraph-properties fo:text-align="center"/></style:style>
+<style:style style:name="Tc" style:family="table-column"><style:table-column-properties style:column-width="5cm"/></style:style>
+<style:style style:name="Cell" style:family="table-cell"><style:table-cell-properties fo:border="0.5pt solid #000000" fo:padding="0.1cm"/></style:style>
+<style:style style:name="Shade" style:family="table-cell"><style:table-cell-properties fo:border="0.5pt solid #000000" fo:background-color="#d9e2f3" fo:padding="0.1cm"/></style:style>
+<style:page-layout style:name="pm"><style:page-layout-properties fo:page-width="21cm" fo:page-height="29.7cm" fo:margin="2cm"/><style:header-style/></style:page-layout>
+</office:automatic-styles>
+<office:master-styles><style:master-page style:name="Standard" style:page-layout-name="pm"><style:header><text:p text:style-name="C">En-tête — page <text:page-number text:select-page="current">1</text:page-number></text:p></style:header></style:master-page></office:master-styles>
+<office:body><office:text>
+<text:h text:style-name="Heading_20_1" text:outline-level="1">Rapport d’essai : été, cœur, 5 €</text:h>
+<text:p text:style-name="J">Du <text:span text:style-name="B">gras</text:span>, de l’<text:span text:style-name="I">italique</text:span>, du <text:span text:style-name="U">souligné</text:span>, du <text:span text:style-name="R">rouge en 16</text:span>, du <text:span text:style-name="H">surligné</text:span>, x<text:span text:style-name="S">2</text:span>, un <text:a xlink:type="simple" xlink:href="https://example.org/page">lien</text:a> et une note<text:note text:note-class="footnote"><text:note-citation>1</text:note-citation><text:note-body><text:p>Texte de la note.</text:p></text:note-body></text:note>. Du grec αβγ, du russe привет, du japonais 日本語.</text:p>
+<text:list text:style-name="L1"><text:list-item><text:p>Première puce</text:p></text:list-item><text:list-item><text:p>Deuxième puce</text:p><text:list><text:list-item><text:p>Sous-point a</text:p></text:list-item><text:list-item><text:p>Sous-point b</text:p></text:list-item></text:list></text:list-item></text:list>
+<text:list text:style-name="L2"><text:list-item><text:p>Un</text:p></text:list-item><text:list-item><text:p>Deux</text:p></text:list-item></text:list>
+<table:table table:name="T"><table:table-column table:style-name="Tc" table:number-columns-repeated="3"/>
+<table:table-row><table:table-cell table:style-name="Shade" table:number-columns-spanned="3"><text:p text:style-name="C">Titre fusionné</text:p></table:table-cell><table:covered-table-cell/><table:covered-table-cell/></table:table-row>
+<table:table-row><table:table-cell table:style-name="Cell" table:number-rows-spanned="2"><text:p>Haut</text:p></table:table-cell><table:table-cell table:style-name="Cell"><text:p>B</text:p></table:table-cell><table:table-cell table:style-name="Cell"><text:p>C</text:p></table:table-cell></table:table-row>
+<table:table-row><table:covered-table-cell/><table:table-cell table:style-name="Cell"><text:p>E</text:p></table:table-cell><table:table-cell table:style-name="Cell"><text:p>F</text:p></table:table-cell></table:table-row>
+</table:table>
+<text:p text:style-name="C"><draw:frame draw:name="img" text:anchor-type="as-char" svg:width="4cm" svg:height="2cm"><draw:image><office:binary-data>iVBORw0KGgoAAAANSUhEUgAAAHgAAAA8CAIAAAAiz+n/AAAAhklEQVR4nO3QAQkAIADAMJOY04jGsoXCHTzA2Zhr60Lj+cEngQbdCjToVqBBtwINuhVo0K1Ag24FGnQr0KBbgQbdCjToVqBBtwINuhVo0K1Ag24FGnQr0KBbgQbdCjToVqBBtwINuhVo0K1Ag24FGnQr0KBbgQbdCjToVqBBtwINuhVo0K0OwOt1+wCGFfwAAAAASUVORK5CYII=</office:binary-data></draw:image><svg:desc>Un rectangle bleu</svg:desc></draw:frame></text:p>
+<text:p text:style-name="Standard">Dernier paragraphe.<text:line-break/>Après un saut de ligne.<text:tab/>Tab.</text:p>
+</office:text></office:body></office:document>

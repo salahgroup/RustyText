@@ -1,0 +1,56 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.96"
+license = "MPL-2.0"
+repository = "https://github.com/salahgroup/RustyText"
+
+[workspace.dependencies]
+rt-core = { path = "crates/core" }
+rt-document = { path = "crates/document" }
+rt-scene = { path = "crates/scene" }
+rt-fonts = { path = "crates/fonts" }
+rt-layout = { path = "crates/layout" }
+rt-render = { path = "crates/render" }
+rt-pdf = { path = "crates/pdf" }
+rt-odf = { path = "crates/odf" }
+rt-docx = { path = "crates/docx" }
+rt-doc = { path = "crates/doc" }
+rt-textformats = { path = "crates/textformats" }
+rt-files = { path = "crates/files" }
+rt-editor = { path = "crates/editor" }
+rt-language = { path = "crates/language" }
+serde = { version = "1", features = ["derive", "rc"] }
+thiserror = "2"
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+unused = { level = "warn", priority = -1 }
+
+[workspace.lints.clippy]
+unwrap_used = "warn"
+panic = "warn"
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+opt-level = 2
+debug = false
+
+# For daily work and measures: quick to build.
+[profile.release]
+codegen-units = 16
+incremental = true
+
+# For what users download.
+[profile.dist]
+inherits = "release"
+lto = "thin"
+codegen-units = 1
+incremental = false
+strip = true
